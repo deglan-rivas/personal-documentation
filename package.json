@@ -1,0 +1,17 @@
+{
+  "name": "nextra-documentation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel dev",
+    "build": "pnpm --parallel build",
+    "shared:dev": "pnpm --filter shared dev",
+    "work-jne:dev": "pnpm --filter work-jne dev"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
